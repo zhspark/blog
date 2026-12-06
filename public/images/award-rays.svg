@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 620">
+  <rect width="1000" height="620" fill="#fff5cf"/>
+  <g fill="#ffd744">
+    <path d="m500 310-35-310h70z"/><path d="m500 310 35 310h-70z"/>
+    <path d="m500 310 310-35v70z"/><path d="m500 310-310 35v-70z"/>
+  </g>
+  <circle cx="500" cy="310" r="172" fill="#ff7b62"/>
+  <circle cx="500" cy="310" r="119" fill="#fff5cf"/>
+  <path d="m500 214 28 57 63 9-46 44 11 63-56-30-56 30 11-63-46-44 63-9z" fill="#1d61d8"/>
+</svg>
