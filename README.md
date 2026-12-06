@@ -2,6 +2,12 @@
 
 一个完全前端的中英双语个人博客，使用 React、TypeScript、Vite 和 Tailwind CSS 构建，不依赖后端或数据库。网站默认打开个人信息页，顶部固定导航栏可以在个人信息、项目、论文、比赛奖项、生活和小游戏页面之间切换。
 
+## 部署到 GitHub Pages
+
+仓库已配置 GitHub Actions。将代码推送到 `main` 分支后，会自动构建并发布到 GitHub Pages。首次发布前，请在仓库 **Settings → Pages → Build and deployment** 中将 Source 设为 **GitHub Actions**。
+
+已配置自定义域名 `intzhou.com`（`public/CNAME`）。在域名服务商处设置 DNS：根域名 `@` 添加 GitHub Pages 提供的 A 记录，`www` 添加指向 `zhspark.github.io` 的 CNAME；随后在仓库 **Settings → Pages → Custom domain** 中填写 `intzhou.com` 并保存。DNS 生效且 Pages 验证通过后，可启用 Enforce HTTPS。
+
 ## 本地运行
 
 ```bash

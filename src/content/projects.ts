@@ -30,7 +30,7 @@ export const projects: ContentItem[] = [
       { zh: "素材剪辑", en: "Media Editing" },
       { zh: "AI助手", en: "AI Assistant" },
     ],
-    image: "/images/yingji.png",
+    image: `${import.meta.env.BASE_URL}images/yingji.png`,
   },
 
 ];
