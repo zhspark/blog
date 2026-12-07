@@ -153,7 +153,6 @@ export default function App() {
     <div className="site">
       <header className="topbar">
         <button className="wordmark" onClick={() => goToPage("about")} aria-label="zhouheng home">
-          ZH<span>.</span>
         </button>
         <nav aria-label={language === "zh" ? "主导航" : "Main navigation"}>
           {t.nav.map((item, index) => (
