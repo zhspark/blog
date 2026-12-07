@@ -27,7 +27,7 @@ export const lifePosts: LifePost[] = [
       en: "Tropic of Cancer in Shantou",
     },
     location: { zh: "汕头", en: "Weihai" },
-    images: ["/images/beihuigui.jpg"],
+    images: ["/images/beihuigui.JPG"],
   },
   {
     id: "wei hai",
@@ -37,7 +37,7 @@ export const lifePosts: LifePost[] = [
       en: "The Broken Ship of Weihai",
     },
     location: { zh: "威海", en: "Weihai" },
-    images: ["/images/weihai.jpg"],
+    images: ["/images/weihai.JPG"],
   },
   {
     id: "New year",
