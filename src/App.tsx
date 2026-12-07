@@ -105,7 +105,7 @@ export default function App() {
   const t =
     language === "zh"
       ? {
-          nav: ["个人信息", "项目", "论文", "比赛奖项", "生活", "小游戏"],
+          nav: ["个人信息", "项目", "论文", "竞赛", "生活", "小游戏"],
           intro: "你好，我是",
           location: "来自",
           about: "关于我",
@@ -118,7 +118,7 @@ export default function App() {
           view: "查看相关链接",
         }
       : {
-          nav: ["Profile", "Projects", "Papers", "Awards", "Life", "Game"],
+          nav: ["Profile", "Projects", "Papers", "Competition", "Life", "Game"],
           intro: "Hello I'm",
           location: "Based in",
           about: "About me",
