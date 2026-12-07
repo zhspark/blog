@@ -9,33 +9,43 @@ export type LifePost = {
 };
 
 export const lifePosts: LifePost[] = [
-  // {
-  //   id: "sunny-afternoon",
-  //   date: { zh: "2026年3月8日", en: "March 8, 2026" },
-  //   text: {
-  //     zh: "午后的阳光刚刚好。泡一杯咖啡，整理最近的想法，也给忙碌的生活留一点空白。",
-  //     en: "The afternoon light was just right. Coffee, a few notes, and some much-needed space in a busy week.",
-  //   },
-  //   location: { zh: "窗边", en: "By the window" },
-  //   images: ["/images/life-sunny-desk.png"],
-  // },
-  // {
-  //   id: "color-walk",
-  //   date: { zh: "2026年2月21日", en: "February 21, 2026" },
-  //   text: {
-  //     zh: "散步时遇到一组很有趣的颜色和光影。生活里的灵感，往往藏在不经意的瞬间。",
-  //     en: "Found a lovely mix of color and light on a walk. Inspiration often hides in the moments we almost miss.",
-  //   },
-  //   location: { zh: "城市漫步", en: "City walk" },
-  //   images: ["/images/project-sun.png"],
-  // },
-  // {
-  //   id: "visual-notes",
-  //   date: { zh: "2026年1月30日", en: "January 30, 2026" },
-  //   text: {
-  //     zh: "最近的一页视觉笔记。把复杂的事情画下来之后，思路也会慢慢变得清楚。",
-  //     en: "A page from my recent visual notes. Drawing complex ideas often helps the thinking become clearer.",
-  //   },
-  //   images: ["/images/paper-grid.svg"],
-  // },
+  {
+    id: "Nanjing",
+    date: { zh: "2026年9月9日", en: "September 9, 2026" },
+    text: {
+      zh: "夜晚的南京玄武湖",
+      en: "Xuanwu Lake of Nanjing ai night",
+    },
+    location: { zh: "南京", en: "Nanjing" },
+    images: ["/images/nanjing.jpg"],
+  },
+  {
+    id: "beihuigui",
+    date: { zh: "2026年7月15日", en: "July 15, 2026" },
+    text: {
+      zh: "汕头的北回归线",
+      en: "Tropic of Cancer in Shantou",
+    },
+    location: { zh: "汕头", en: "Weihai" },
+    images: ["/images/beihuigui.jpg"],
+  },
+  {
+    id: "wei hai",
+    date: { zh: "2026年1月2日", en: "January 2, 2026" },
+    text: {
+      zh: "威海的布鲁威斯号",
+      en: "The Broken Ship of Weihai",
+    },
+    location: { zh: "威海", en: "Weihai" },
+    images: ["/images/weihai.jpg"],
+  },
+  {
+    id: "New year",
+    date: { zh: "2026年1月1日", en: "January 1, 2026" },
+    text: {
+      zh: "2026",
+      en: "2026",
+    },
+    images: ["/images/2026.jpg"],
+  },
 ];
